@@ -39,3 +39,7 @@ Pairs with [AI Safety Seatbelt](https://github.com/swetha-8219/ai-safety-seatbel
 the injection tripwire, grounding checks, approval gate and evals the checklist calls for.
 
 Contributions welcome: open an issue or PR with checklist items, phase templates, or examples.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
